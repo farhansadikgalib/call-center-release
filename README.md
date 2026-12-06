@@ -9,16 +9,11 @@
 
 <br/>
 
-<h3>Download Call Center 1.0.0</h3>
+<a href="https://github.com/farhansadikgalib/call-center-release/releases/download/v1.0.0/CallCenter-Setup-1.0.0.exe"><img src="assets/btn-windows.svg" alt="Download for Windows" width="260"/></a>
+&nbsp;&nbsp;
+<a href="https://github.com/farhansadikgalib/call-center-release/releases/download/v1.0.0/CallCenter-1.0.0.dmg"><img src="assets/btn-macos.svg" alt="Download for macOS" width="260"/></a>
 
-<table>
-<tr>
-<td align="center" width="260"><b>Windows 10 / 11</b><br/>Installer (.exe), 19 MB<br/><br/><a href="https://github.com/farhansadikgalib/call-center-release/releases/download/v1.0.0/CallCenter-Setup-1.0.0.exe"><b>Download for Windows</b></a></td>
-<td align="center" width="260"><b>macOS</b><br/>Disk image (.dmg), 41 MB<br/><br/><a href="https://github.com/farhansadikgalib/call-center-release/releases/download/v1.0.0/CallCenter-1.0.0.dmg"><b>Download for macOS</b></a></td>
-</tr>
-</table>
-
-<sub>Version 1.0.0 &nbsp;|&nbsp; <a href="https://github.com/farhansadikgalib/call-center-release/releases">All releases</a></sub>
+<sub>Windows 10 / 11 installer &middot; macOS disk image &middot; <a href="https://github.com/farhansadikgalib/call-center-release/releases">All releases</a></sub>
 
 <br/><br/>
 
