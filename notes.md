@@ -1,4 +1,4 @@
-## Call Center 1.0.0
+## Call Center
 
 First public release.
 

@@ -13,7 +13,6 @@
 &nbsp;&nbsp;
 <a href="https://github.com/farhansadikgalib/call-center-release/releases/download/v1.0.0/CallCenter-1.0.0.dmg"><img src="assets/btn-macos.svg" alt="Download for macOS" width="260"/></a>
 
-<sub>Windows 10 / 11 installer &middot; macOS disk image &middot; <a href="https://github.com/farhansadikgalib/call-center-release/releases">All releases</a></sub>
 
 <br/><br/>
 
