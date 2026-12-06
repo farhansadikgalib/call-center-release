@@ -8,7 +8,6 @@
 Live calls, customer tickets, recordings, CDR reports and agent activity in one place.
 
 [![Latest release](https://img.shields.io/github/v/release/farhansadikgalib/call-center-cscr-app?style=for-the-badge&color=2563eb)](https://github.com/farhansadikgalib/call-center-cscr-app/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/farhansadikgalib/call-center-cscr-app/total?style=for-the-badge&color=16a34a)](https://github.com/farhansadikgalib/call-center-cscr-app/releases)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS-475569?style=for-the-badge)
 
 <br/>
